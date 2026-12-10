@@ -1,0 +1,129 @@
+{
+  "device": "cpu",
+  "torch": "2.2.0+cu118",
+  "threads": 2,
+  "seed": 2026,
+  "parameters": 169,
+  "counts": {
+    "train": {
+      "nonadjacent": 452,
+      "verified_seam": 63,
+      "wrong_pose": 236,
+      "unrelated": 73,
+      "symmetry_abstention": 75
+    },
+    "validation": {
+      "nonadjacent": 149,
+      "verified_seam": 19,
+      "wrong_pose": 69,
+      "unrelated": 46,
+      "symmetry_abstention": 50
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 1.2790900743924654,
+      "validation": {
+        "ap": 0.35977630940557015,
+        "precision": 0.06713780918727916,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 264
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 1.2426152045910175,
+      "validation": {
+        "ap": 0.9217718016617288,
+        "precision": 0.06713780918727916,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 264
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 1.2002864388319163,
+      "validation": {
+        "ap": 0.9540100250626566,
+        "precision": 0.08558558558558559,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 203
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 1.1571936011314392,
+      "validation": {
+        "ap": 0.9552631578947368,
+        "precision": 0.1484375,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 109
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 1.1082956836773799,
+      "validation": {
+        "ap": 0.9540100250626566,
+        "precision": 0.27941176470588236,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 49
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 1.0395609736442566,
+      "validation": {
+        "ap": 0.9477010607213757,
+        "precision": 0.296875,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 45
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 0.9698991087766794,
+      "validation": {
+        "ap": 0.9499430394167236,
+        "precision": 0.4222222222222222,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 26
+      }
+    }
+  ],
+  "best_epoch": 4,
+  "threshold": 0.55,
+  "validation": {
+    "ap": 0.9552631578947368,
+    "precision": 0.48717948717948717,
+    "recall": 1.0,
+    "positives": 19,
+    "n": 283,
+    "tp": 19,
+    "fp": 20
+  },
+  "preprocessing_seconds": 10.850370999998631,
+  "training_seconds": 2.192430200000672
+}

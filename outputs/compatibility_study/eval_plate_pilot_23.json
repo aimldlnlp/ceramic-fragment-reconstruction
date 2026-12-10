@@ -1,0 +1,215 @@
+{
+  "group": "plate_pilot_23",
+  "case": "nominal",
+  "ranking": {
+    "appearance": {
+      "top1_correct": 7,
+      "total": 7,
+      "ap": 0.9821428571428571,
+      "precision": 0.6363636363636364,
+      "recall": 1.0,
+      "positives": 7,
+      "n": 101,
+      "tp": 7,
+      "fp": 4
+    },
+    "geometry_ablation": {
+      "top1_correct": 7,
+      "total": 7,
+      "ap": 1.0,
+      "precision": 0.6363636363636364,
+      "recall": 1.0,
+      "positives": 7,
+      "n": 101,
+      "tp": 7,
+      "fp": 4
+    },
+    "classical": {
+      "top1_correct": 7,
+      "total": 7,
+      "ap": 1.0,
+      "precision": 0.875,
+      "recall": 1.0,
+      "positives": 7,
+      "n": 101,
+      "tp": 7,
+      "fp": 1
+    }
+  },
+  "seam_candidate_hits": 7,
+  "comparable_true_seams": 7,
+  "symmetry_abstention": false,
+  "candidate_count": 101,
+  "oracle": {
+    "edges": 7,
+    "raw": {
+      "selected": 7,
+      "valid_selected": 7,
+      "valid_observed": 7,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.2099015634047481,
+      "centroid_mm": 4.451648669768851,
+      "rotation_deg": 3.5723020015780884,
+      "seam_rms_mm": 8.513914295880145,
+      "symmetry_abstention": false
+    },
+    "refined": {
+      "selected": 7,
+      "valid_selected": 7,
+      "valid_observed": 7,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.015007215007215007,
+      "centroid_mm": 1.4913609822825085,
+      "rotation_deg": 0.8980140442174265,
+      "seam_rms_mm": 2.4770810135869983,
+      "symmetry_abstention": false
+    },
+    "optimizer": {
+      "success": true,
+      "nfev": 16,
+      "residual_rms_m": 0.0002036055694993442,
+      "max_translation_adjustment_m": 0.0046619399018437025
+    }
+  },
+  "methods": {
+    "classical": {
+      "status": "ambiguous",
+      "accepted": 14,
+      "elapsed_seconds": 25.691660100001172,
+      "process_peak_bytes": 380383232,
+      "process_rss_bytes": 377516032,
+      "links": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "correct_pose_links": 6,
+      "selected": 7,
+      "valid_selected": 7,
+      "valid_observed": 7,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.0274109145277847,
+      "centroid_mm": 1.4394867288561484,
+      "rotation_deg": 3.3074114737621123,
+      "seam_rms_mm": 3.1560464431893402,
+      "symmetry_abstention": false
+    },
+    "seam_aware": {
+      "status": "ambiguous",
+      "accepted": 19,
+      "elapsed_seconds": 28.513330300000234,
+      "process_peak_bytes": 380383232,
+      "process_rss_bytes": 377516032,
+      "links": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "correct_pose_links": 3,
+      "selected": 4,
+      "valid_selected": 4,
+      "valid_observed": 7,
+      "valid_rejected": 3,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.01523096129837703,
+      "centroid_mm": 1.4556841887275467,
+      "rotation_deg": 1.8529841879256754,
+      "seam_rms_mm": 1.4598112634989593,
+      "symmetry_abstention": false
+    },
+    "learned": {
+      "status": "ambiguous",
+      "accepted": 2,
+      "elapsed_seconds": 9.798262399999658,
+      "process_peak_bytes": 380383232,
+      "process_rss_bytes": 379170816,
+      "links": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "correct_pose_links": 2,
+      "selected": 7,
+      "valid_selected": 7,
+      "valid_observed": 7,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.024235429890363532,
+      "centroid_mm": 105.41205204276814,
+      "rotation_deg": 124.64140262145365,
+      "seam_rms_mm": 121.46368418159275,
+      "symmetry_abstention": false
+    }
+  }
+}

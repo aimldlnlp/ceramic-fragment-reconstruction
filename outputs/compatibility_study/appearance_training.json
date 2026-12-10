@@ -1,0 +1,103 @@
+{
+  "device": "cpu",
+  "torch": "2.2.0+cu118",
+  "threads": 2,
+  "seed": 2026,
+  "parameters": 3505,
+  "counts": {
+    "train": {
+      "nonadjacent": 452,
+      "verified_seam": 63,
+      "wrong_pose": 236,
+      "unrelated": 73,
+      "symmetry_abstention": 75
+    },
+    "validation": {
+      "nonadjacent": 149,
+      "verified_seam": 19,
+      "wrong_pose": 69,
+      "unrelated": 46,
+      "symmetry_abstention": 50
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 1.2440818823300874,
+      "validation": {
+        "ap": 0.9612837240159222,
+        "precision": 0.2878787878787879,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 47
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1943822732338538,
+      "validation": {
+        "ap": 0.9625476647535471,
+        "precision": 0.09895833333333333,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 173
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 1.1460644144278307,
+      "validation": {
+        "ap": 0.9226295941112874,
+        "precision": 0.09359605911330049,
+        "recall": 1.0,
+        "positives": 19,
+        "n": 283,
+        "tp": 19,
+        "fp": 184
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0757553394024189,
+      "validation": {
+        "ap": 0.9406126992219589,
+        "precision": 0.7727272727272727,
+        "recall": 0.8947368421052632,
+        "positives": 19,
+        "n": 283,
+        "tp": 17,
+        "fp": 5
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 0.9752104649176965,
+      "validation": {
+        "ap": 0.7568530177117436,
+        "precision": 0.2571428571428571,
+        "recall": 0.9473684210526315,
+        "positives": 19,
+        "n": 283,
+        "tp": 18,
+        "fp": 52
+      }
+    }
+  ],
+  "best_epoch": 2,
+  "threshold": 0.55,
+  "validation": {
+    "ap": 0.9625476647535471,
+    "precision": 0.5277777777777778,
+    "recall": 1.0,
+    "positives": 19,
+    "n": 283,
+    "tp": 19,
+    "fp": 17
+  },
+  "preprocessing_seconds": 11.4168707000008,
+  "training_seconds": 3.779972700000144
+}

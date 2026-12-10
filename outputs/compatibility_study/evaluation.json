@@ -1,0 +1,987 @@
+{
+  "ranking": {
+    "appearance": {
+      "ap": 0.8554095886914742,
+      "precision": 0.46938775510204084,
+      "recall": 0.9583333333333334,
+      "positives": 24,
+      "n": 348,
+      "tp": 23,
+      "fp": 26
+    },
+    "geometry_ablation": {
+      "ap": 0.9672787970506844,
+      "precision": 0.48,
+      "recall": 1.0,
+      "positives": 24,
+      "n": 348,
+      "tp": 24,
+      "fp": 26
+    },
+    "classical": {
+      "ap": 0.9017392619265396,
+      "precision": 0.696969696969697,
+      "recall": 0.9583333333333334,
+      "positives": 24,
+      "n": 348,
+      "tp": 23,
+      "fp": 10
+    }
+  },
+  "scenes": [
+    {
+      "group": "plate_pilot_19",
+      "case": "nominal",
+      "ranking": {
+        "appearance": {
+          "top1_correct": 6,
+          "total": 6,
+          "ap": 0.7619047619047619,
+          "precision": 0.38461538461538464,
+          "recall": 0.8333333333333334,
+          "positives": 6,
+          "n": 75,
+          "tp": 5,
+          "fp": 8
+        },
+        "geometry_ablation": {
+          "top1_correct": 6,
+          "total": 6,
+          "ap": 0.8357142857142857,
+          "precision": 0.46153846153846156,
+          "recall": 1.0,
+          "positives": 6,
+          "n": 75,
+          "tp": 6,
+          "fp": 7
+        },
+        "classical": {
+          "top1_correct": 6,
+          "total": 6,
+          "ap": 0.6973905723905723,
+          "precision": 0.5,
+          "recall": 0.8333333333333334,
+          "positives": 6,
+          "n": 75,
+          "tp": 5,
+          "fp": 5
+        }
+      },
+      "seam_candidate_hits": 6,
+      "comparable_true_seams": 6,
+      "symmetry_abstention": false,
+      "candidate_count": 75,
+      "oracle": {
+        "edges": 6,
+        "raw": {
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.36125290023201856,
+          "centroid_mm": 8.805664781980276,
+          "rotation_deg": 8.982414774273703,
+          "seam_rms_mm": 19.07748100577695,
+          "symmetry_abstention": false
+        },
+        "refined": {
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.020828511918537376,
+          "centroid_mm": 1.9061260415676924,
+          "rotation_deg": 1.8981671440323669,
+          "seam_rms_mm": 3.4949727779092314,
+          "symmetry_abstention": false
+        },
+        "optimizer": {
+          "success": true,
+          "nfev": 48,
+          "residual_rms_m": 0.0005329183355524137,
+          "max_translation_adjustment_m": 0.011881798971633991
+        }
+      },
+      "methods": {
+        "classical": {
+          "status": "ambiguous",
+          "accepted": 11,
+          "elapsed_seconds": 16.822221299999,
+          "process_peak_bytes": 359931904,
+          "process_rss_bytes": 359931904,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "correct_pose_links": 5,
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.028035217794253938,
+          "centroid_mm": 4.661728701114247,
+          "rotation_deg": 7.561213603668741,
+          "seam_rms_mm": 8.493414168423381,
+          "symmetry_abstention": false
+        },
+        "seam_aware": {
+          "status": "ambiguous",
+          "accepted": 11,
+          "elapsed_seconds": 17.584311500000695,
+          "process_peak_bytes": 361373696,
+          "process_rss_bytes": 360087552,
+          "links": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "correct_pose_links": 2,
+          "selected": 3,
+          "valid_selected": 3,
+          "valid_observed": 6,
+          "valid_rejected": 3,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.03149113660062565,
+          "centroid_mm": 1.975056559830234,
+          "rotation_deg": 2.7027891726162694,
+          "seam_rms_mm": 2.875585284895502,
+          "symmetry_abstention": false
+        },
+        "learned": {
+          "status": "ambiguous",
+          "accepted": 8,
+          "elapsed_seconds": 14.968743400000676,
+          "process_peak_bytes": 367038464,
+          "process_rss_bytes": 367038464,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "correct_pose_links": 5,
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.02825382121352478,
+          "centroid_mm": 4.669053618110464,
+          "rotation_deg": 7.585995082505994,
+          "seam_rms_mm": 8.47785313343341,
+          "symmetry_abstention": false
+        }
+      }
+    },
+    {
+      "group": "plate_pilot_20",
+      "case": "nominal",
+      "ranking": {
+        "appearance": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 0.8714285714285713,
+          "precision": 0.4117647058823529,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 99,
+          "tp": 7,
+          "fp": 10
+        },
+        "geometry_ablation": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 1.0,
+          "precision": 0.4117647058823529,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 99,
+          "tp": 7,
+          "fp": 10
+        },
+        "classical": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 1.0,
+          "precision": 0.7,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 99,
+          "tp": 7,
+          "fp": 3
+        }
+      },
+      "seam_candidate_hits": 7,
+      "comparable_true_seams": 7,
+      "symmetry_abstention": false,
+      "candidate_count": 99,
+      "oracle": {
+        "edges": 7,
+        "raw": {
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.14411199560801538,
+          "centroid_mm": 4.641558514451275,
+          "rotation_deg": 3.377609553941555,
+          "seam_rms_mm": 7.2492649575960915,
+          "symmetry_abstention": false
+        },
+        "refined": {
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.013219807304503697,
+          "centroid_mm": 2.0616742540433064,
+          "rotation_deg": 1.3019916495793937,
+          "seam_rms_mm": 2.5333544918475615,
+          "symmetry_abstention": false
+        },
+        "optimizer": {
+          "success": true,
+          "nfev": 21,
+          "residual_rms_m": 0.00014106212958158476,
+          "max_translation_adjustment_m": 0.0036210934583692867
+        }
+      },
+      "methods": {
+        "classical": {
+          "status": "ambiguous",
+          "accepted": 16,
+          "elapsed_seconds": 27.766793900000266,
+          "process_peak_bytes": 373788672,
+          "process_rss_bytes": 371785728,
+          "links": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "correct_pose_links": 7,
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.03070175438596491,
+          "centroid_mm": 2.0530897450976227,
+          "rotation_deg": 3.990064880771036,
+          "seam_rms_mm": 3.526087049064608,
+          "symmetry_abstention": false
+        },
+        "seam_aware": {
+          "status": "ambiguous",
+          "accepted": 24,
+          "elapsed_seconds": 31.486634400000185,
+          "process_peak_bytes": 373788672,
+          "process_rss_bytes": 371843072,
+          "links": [
+            [
+              0,
+              3
+            ]
+          ],
+          "correct_pose_links": 1,
+          "selected": 2,
+          "valid_selected": 2,
+          "valid_observed": 7,
+          "valid_rejected": 5,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.009251916468411314,
+          "centroid_mm": 0.2165950717793445,
+          "rotation_deg": 1.1522186719263552,
+          "seam_rms_mm": 1.0041974447281043,
+          "symmetry_abstention": false
+        },
+        "learned": {
+          "status": "ambiguous",
+          "accepted": 4,
+          "elapsed_seconds": 12.755705899999157,
+          "process_peak_bytes": 374943744,
+          "process_rss_bytes": 374923264,
+          "links": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "correct_pose_links": 7,
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.030975877192982455,
+          "centroid_mm": 2.0475850000894575,
+          "rotation_deg": 4.014823642293231,
+          "seam_rms_mm": 3.5051025143422865,
+          "symmetry_abstention": false
+        }
+      }
+    },
+    {
+      "group": "plate_pilot_21",
+      "case": "missing",
+      "ranking": {
+        "appearance": {
+          "top1_correct": 0,
+          "total": 0,
+          "ap": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "positives": 0,
+          "n": 0,
+          "tp": 0,
+          "fp": 0
+        },
+        "geometry_ablation": {
+          "top1_correct": 0,
+          "total": 0,
+          "ap": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "positives": 0,
+          "n": 0,
+          "tp": 0,
+          "fp": 0
+        },
+        "classical": {
+          "top1_correct": 0,
+          "total": 0,
+          "ap": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "positives": 0,
+          "n": 0,
+          "tp": 0,
+          "fp": 0
+        }
+      },
+      "seam_candidate_hits": 0,
+      "comparable_true_seams": 0,
+      "symmetry_abstention": true,
+      "candidate_count": 30,
+      "oracle": null,
+      "methods": {
+        "classical": {
+          "status": "ambiguous",
+          "accepted": 15,
+          "elapsed_seconds": 4.867985900000349,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 377008128,
+          "links": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "correct_pose_links": null,
+          "selected": 4,
+          "valid_selected": 4,
+          "valid_observed": 4,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.010217320791436913,
+          "centroid_mm": null,
+          "rotation_deg": null,
+          "seam_rms_mm": null,
+          "symmetry_abstention": true
+        },
+        "seam_aware": {
+          "status": "ambiguous",
+          "accepted": 19,
+          "elapsed_seconds": 5.525554599998941,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 377008128,
+          "links": [
+            [
+              0,
+              1
+            ]
+          ],
+          "correct_pose_links": null,
+          "selected": 2,
+          "valid_selected": 2,
+          "valid_observed": 4,
+          "valid_rejected": 2,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.012487836522867337,
+          "centroid_mm": null,
+          "rotation_deg": null,
+          "seam_rms_mm": null,
+          "symmetry_abstention": true
+        },
+        "learned": {
+          "status": "ambiguous",
+          "accepted": 15,
+          "elapsed_seconds": 4.504163300000073,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 375222272,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "correct_pose_links": null,
+          "selected": 4,
+          "valid_selected": 4,
+          "valid_observed": 4,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.020695230396119646,
+          "centroid_mm": null,
+          "rotation_deg": null,
+          "seam_rms_mm": null,
+          "symmetry_abstention": true
+        }
+      }
+    },
+    {
+      "group": "plate_pilot_22",
+      "case": "distractor",
+      "ranking": {
+        "appearance": {
+          "top1_correct": 4,
+          "total": 4,
+          "ap": 1.0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "positives": 4,
+          "n": 73,
+          "tp": 4,
+          "fp": 4
+        },
+        "geometry_ablation": {
+          "top1_correct": 4,
+          "total": 4,
+          "ap": 1.0,
+          "precision": 0.4444444444444444,
+          "recall": 1.0,
+          "positives": 4,
+          "n": 73,
+          "tp": 4,
+          "fp": 5
+        },
+        "classical": {
+          "top1_correct": 4,
+          "total": 4,
+          "ap": 1.0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "positives": 4,
+          "n": 73,
+          "tp": 4,
+          "fp": 1
+        }
+      },
+      "seam_candidate_hits": 4,
+      "comparable_true_seams": 4,
+      "symmetry_abstention": false,
+      "candidate_count": 73,
+      "oracle": {
+        "edges": 4,
+        "raw": {
+          "selected": 5,
+          "valid_selected": 5,
+          "valid_observed": 5,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.026162205675186154,
+          "centroid_mm": 2.7350206366932275,
+          "rotation_deg": 2.1742617350871174,
+          "seam_rms_mm": 2.9239241735409243,
+          "symmetry_abstention": false
+        },
+        "refined": {
+          "selected": 5,
+          "valid_selected": 5,
+          "valid_observed": 5,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.014880353911120048,
+          "centroid_mm": 2.3726956484959203,
+          "rotation_deg": 2.348795151853949,
+          "seam_rms_mm": 2.077596521032131,
+          "symmetry_abstention": false
+        },
+        "optimizer": {
+          "success": true,
+          "nfev": 17,
+          "residual_rms_m": 7.564366165394135e-05,
+          "max_translation_adjustment_m": 0.0011053229760849951
+        }
+      },
+      "methods": {
+        "classical": {
+          "status": "ambiguous",
+          "accepted": 8,
+          "elapsed_seconds": 11.986182800001188,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 375517184,
+          "links": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "correct_pose_links": 4,
+          "selected": 6,
+          "valid_selected": 5,
+          "valid_observed": 5,
+          "valid_rejected": 0,
+          "foreign_selected": 1,
+          "unassociated_selected": 0,
+          "max_overlap": 0.04947634525099314,
+          "centroid_mm": 4.498139836404019,
+          "rotation_deg": 3.0575865017981734,
+          "seam_rms_mm": 4.033826261988609,
+          "symmetry_abstention": false
+        },
+        "seam_aware": {
+          "status": "ambiguous",
+          "accepted": 16,
+          "elapsed_seconds": 13.516973100000541,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 375521280,
+          "links": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "correct_pose_links": 2,
+          "selected": 3,
+          "valid_selected": 3,
+          "valid_observed": 5,
+          "valid_rejected": 2,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.014868394615230058,
+          "centroid_mm": 1.1417569702228607,
+          "rotation_deg": 1.488331958560144,
+          "seam_rms_mm": 2.0560573525761834,
+          "symmetry_abstention": false
+        },
+        "learned": {
+          "status": "ambiguous",
+          "accepted": 16,
+          "elapsed_seconds": 9.99787060000017,
+          "process_peak_bytes": 379920384,
+          "process_rss_bytes": 376836096,
+          "links": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "correct_pose_links": 2,
+          "selected": 5,
+          "valid_selected": 4,
+          "valid_observed": 5,
+          "valid_rejected": 1,
+          "foreign_selected": 1,
+          "unassociated_selected": 0,
+          "max_overlap": 0.01431200163565733,
+          "centroid_mm": 10.313179385178206,
+          "rotation_deg": 16.43885325616738,
+          "seam_rms_mm": 1.8358821886669558,
+          "symmetry_abstention": false
+        }
+      }
+    },
+    {
+      "group": "plate_pilot_23",
+      "case": "nominal",
+      "ranking": {
+        "appearance": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 0.9821428571428571,
+          "precision": 0.6363636363636364,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 101,
+          "tp": 7,
+          "fp": 4
+        },
+        "geometry_ablation": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 1.0,
+          "precision": 0.6363636363636364,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 101,
+          "tp": 7,
+          "fp": 4
+        },
+        "classical": {
+          "top1_correct": 7,
+          "total": 7,
+          "ap": 1.0,
+          "precision": 0.875,
+          "recall": 1.0,
+          "positives": 7,
+          "n": 101,
+          "tp": 7,
+          "fp": 1
+        }
+      },
+      "seam_candidate_hits": 7,
+      "comparable_true_seams": 7,
+      "symmetry_abstention": false,
+      "candidate_count": 101,
+      "oracle": {
+        "edges": 7,
+        "raw": {
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.2099015634047481,
+          "centroid_mm": 4.451648669768851,
+          "rotation_deg": 3.5723020015780884,
+          "seam_rms_mm": 8.513914295880145,
+          "symmetry_abstention": false
+        },
+        "refined": {
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.015007215007215007,
+          "centroid_mm": 1.4913609822825085,
+          "rotation_deg": 0.8980140442174265,
+          "seam_rms_mm": 2.4770810135869983,
+          "symmetry_abstention": false
+        },
+        "optimizer": {
+          "success": true,
+          "nfev": 16,
+          "residual_rms_m": 0.0002036055694993442,
+          "max_translation_adjustment_m": 0.0046619399018437025
+        }
+      },
+      "methods": {
+        "classical": {
+          "status": "ambiguous",
+          "accepted": 14,
+          "elapsed_seconds": 25.691660100001172,
+          "process_peak_bytes": 380383232,
+          "process_rss_bytes": 377516032,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "correct_pose_links": 6,
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.0274109145277847,
+          "centroid_mm": 1.4394867288561484,
+          "rotation_deg": 3.3074114737621123,
+          "seam_rms_mm": 3.1560464431893402,
+          "symmetry_abstention": false
+        },
+        "seam_aware": {
+          "status": "ambiguous",
+          "accepted": 19,
+          "elapsed_seconds": 28.513330300000234,
+          "process_peak_bytes": 380383232,
+          "process_rss_bytes": 377516032,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "correct_pose_links": 3,
+          "selected": 4,
+          "valid_selected": 4,
+          "valid_observed": 7,
+          "valid_rejected": 3,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.01523096129837703,
+          "centroid_mm": 1.4556841887275467,
+          "rotation_deg": 1.8529841879256754,
+          "seam_rms_mm": 1.4598112634989593,
+          "symmetry_abstention": false
+        },
+        "learned": {
+          "status": "ambiguous",
+          "accepted": 2,
+          "elapsed_seconds": 9.798262399999658,
+          "process_peak_bytes": 380383232,
+          "process_rss_bytes": 379170816,
+          "links": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "correct_pose_links": 2,
+          "selected": 7,
+          "valid_selected": 7,
+          "valid_observed": 7,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.024235429890363532,
+          "centroid_mm": 105.41205204276814,
+          "rotation_deg": 124.64140262145365,
+          "seam_rms_mm": 121.46368418159275,
+          "symmetry_abstention": false
+        }
+      }
+    }
+  ],
+  "peak_scope": "Peak working set is cumulative in the shared worker; RSS sampled after each inference."
+}

@@ -1,0 +1,7 @@
+{
+  "frozen_after": "development seeds 11, 12, 13; before validation and test segmentation",
+  "grayscale_threshold": 225,
+  "morphological_close_kernel_px": 5,
+  "minimum_contour_area_px": 250,
+  "criterion": "six detections and matched instance IoU >= 0.85 on each scene; this is a slice-specific check, not a general accuracy promise"
+}

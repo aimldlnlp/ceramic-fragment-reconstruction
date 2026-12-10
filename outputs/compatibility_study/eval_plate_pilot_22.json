@@ -1,0 +1,191 @@
+{
+  "group": "plate_pilot_22",
+  "case": "distractor",
+  "ranking": {
+    "appearance": {
+      "top1_correct": 4,
+      "total": 4,
+      "ap": 1.0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "positives": 4,
+      "n": 73,
+      "tp": 4,
+      "fp": 4
+    },
+    "geometry_ablation": {
+      "top1_correct": 4,
+      "total": 4,
+      "ap": 1.0,
+      "precision": 0.4444444444444444,
+      "recall": 1.0,
+      "positives": 4,
+      "n": 73,
+      "tp": 4,
+      "fp": 5
+    },
+    "classical": {
+      "top1_correct": 4,
+      "total": 4,
+      "ap": 1.0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "positives": 4,
+      "n": 73,
+      "tp": 4,
+      "fp": 1
+    }
+  },
+  "seam_candidate_hits": 4,
+  "comparable_true_seams": 4,
+  "symmetry_abstention": false,
+  "candidate_count": 73,
+  "oracle": {
+    "edges": 4,
+    "raw": {
+      "selected": 5,
+      "valid_selected": 5,
+      "valid_observed": 5,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.026162205675186154,
+      "centroid_mm": 2.7350206366932275,
+      "rotation_deg": 2.1742617350871174,
+      "seam_rms_mm": 2.9239241735409243,
+      "symmetry_abstention": false
+    },
+    "refined": {
+      "selected": 5,
+      "valid_selected": 5,
+      "valid_observed": 5,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.014880353911120048,
+      "centroid_mm": 2.3726956484959203,
+      "rotation_deg": 2.348795151853949,
+      "seam_rms_mm": 2.077596521032131,
+      "symmetry_abstention": false
+    },
+    "optimizer": {
+      "success": true,
+      "nfev": 17,
+      "residual_rms_m": 7.564366165394135e-05,
+      "max_translation_adjustment_m": 0.0011053229760849951
+    }
+  },
+  "methods": {
+    "classical": {
+      "status": "ambiguous",
+      "accepted": 8,
+      "elapsed_seconds": 11.986182800001188,
+      "process_peak_bytes": 379920384,
+      "process_rss_bytes": 375517184,
+      "links": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "correct_pose_links": 4,
+      "selected": 6,
+      "valid_selected": 5,
+      "valid_observed": 5,
+      "valid_rejected": 0,
+      "foreign_selected": 1,
+      "unassociated_selected": 0,
+      "max_overlap": 0.04947634525099314,
+      "centroid_mm": 4.498139836404019,
+      "rotation_deg": 3.0575865017981734,
+      "seam_rms_mm": 4.033826261988609,
+      "symmetry_abstention": false
+    },
+    "seam_aware": {
+      "status": "ambiguous",
+      "accepted": 16,
+      "elapsed_seconds": 13.516973100000541,
+      "process_peak_bytes": 379920384,
+      "process_rss_bytes": 375521280,
+      "links": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "correct_pose_links": 2,
+      "selected": 3,
+      "valid_selected": 3,
+      "valid_observed": 5,
+      "valid_rejected": 2,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.014868394615230058,
+      "centroid_mm": 1.1417569702228607,
+      "rotation_deg": 1.488331958560144,
+      "seam_rms_mm": 2.0560573525761834,
+      "symmetry_abstention": false
+    },
+    "learned": {
+      "status": "ambiguous",
+      "accepted": 16,
+      "elapsed_seconds": 9.99787060000017,
+      "process_peak_bytes": 379920384,
+      "process_rss_bytes": 376836096,
+      "links": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "correct_pose_links": 2,
+      "selected": 5,
+      "valid_selected": 4,
+      "valid_observed": 5,
+      "valid_rejected": 1,
+      "foreign_selected": 1,
+      "unassociated_selected": 0,
+      "max_overlap": 0.01431200163565733,
+      "centroid_mm": 10.313179385178206,
+      "rotation_deg": 16.43885325616738,
+      "seam_rms_mm": 1.8358821886669558,
+      "symmetry_abstention": false
+    }
+  }
+}

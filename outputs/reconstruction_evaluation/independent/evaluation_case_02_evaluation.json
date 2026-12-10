@@ -1,0 +1,45 @@
+{
+  "group": "phase06_final_02",
+  "case": "missing",
+  "status": "partial",
+  "checks": {
+    "detection_identity": true,
+    "coverage": false,
+    "foreign_rejected": true,
+    "geometry": false,
+    "candidate_recall": true,
+    "seam_selection": false,
+    "status": true
+  },
+  "passed": false,
+  "metrics": {
+    "selected": 5,
+    "valid_selected": 5,
+    "valid_observed": 6,
+    "valid_rejected": 1,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.046553267681289166,
+    "centroid_mm": 57.493547129268705,
+    "rotation_deg": 91.59204384048269,
+    "seam_rms_mm": 99.69647225788889,
+    "symmetry_abstention": false
+  },
+  "geometry": {
+    "selected": 5,
+    "valid_selected": 5,
+    "valid_observed": 6,
+    "valid_rejected": 1,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.046553267681289166,
+    "centroid_mm": 57.493547129268705,
+    "rotation_deg": 91.59204384048269,
+    "seam_rms_mm": 99.69647225788889,
+    "symmetry_abstention": false
+  },
+  "symmetry": null,
+  "candidate_recall_numerator": 5,
+  "candidate_recall_denominator": 5,
+  "correct_links": 3
+}

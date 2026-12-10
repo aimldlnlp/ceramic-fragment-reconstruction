@@ -1,0 +1,36 @@
+{
+  "hashes": {
+    "ceramic/rim_matching.py": "b34b88fa4a11ef8961c09299b83daa9c78c6822a6e3189264be334e537cf537b",
+    "ceramic/global_assembly.py": "8c9be569a83131d6aab805d4442d4b20bdfa2851edb0a3c5f65d51ac4e99fb4e",
+    "ceramic/pose_graph.py": "f4e415752265e587b47c03273858f5ae59f437237337fc51ffb4c3c8112e4f4f",
+    "ceramic/pipeline.py": "f4cdcb7f83ccf8314e6723de23c7b1b5fd3ba34505137caf34839fd3801cd963",
+    "ceramic/perception.py": "e50e69d47f1ad00bfd27a77f995fe54dfc9ab73dd80ac54129f28d92db8db4bc",
+    "ceramic/seam_observation.py": "b434cdd11cd0afd00a547a5ff7b2367b802851e851b3326e60cacbd9d865d358",
+    "ceramic/seam_model.py": "267b18be0b239bb432cdb8b74368f8bb718b18985ee4ed79bead337d1d5e8c24",
+    "scripts/pilot_evaluate.py": "6899a57b38ec427d8a6ce6241c70b0e49abb9d95d8e372b1a48a3e383d835b6b",
+    "scripts/pilot_supervision.py": "e26adf85233525c31ace1cf35b9b96c762e8f2c6b3222667a18033035dc1966d",
+    "scripts/pilot_train.py": "a460157115dcf7877ae6667200a4f0d868b39dcabd390d42ba2a25010273abfe",
+    "outputs\\phase05-pilot-001\\appearance.pt": "9f6e797d6ecebe30a0e6c4e3d0ee141dd77d03aca80c0a01c3690237e3192a02",
+    "outputs\\phase05-pilot-001\\geometry_ablation.pt": "6a07276350f4f78be802b74b4ece5cffff7de6b810a9d4723f44489c70394f04",
+    "outputs\\phase05-pilot-001\\observations.json": "847a0352572af65c9470142210d9410847220c6c1cd23ba0a1d4a4f4a68ea35a",
+    "outputs\\phase05-pilot-001\\groups.json": "0437b6fe8228f8b9f2d90fe0e09bb5b020a5a5d32c9b428b52ad60701fa26db1",
+    "outputs\\phase05-pilot-001\\appearance_training.json": "46099aaf88718544992327b470855ff4a929a8e772c504dc8c6a87c8cad22f40",
+    "outputs\\phase05-pilot-001\\geometry_ablation_training.json": "49cae88ce7dd8c3be8d9c8b06294a47dc1a29f1be61113f6338122aa2b85f5a8",
+    "configs/phase04_global_gate.json": "0cb88561dbfe4210f50283634e899804c30fa822df18607ec3f5c3dd00a366b7",
+    "outputs/phase02/calibration.json": "9120e1915e697326c543973e69c426d991a15c53774684a6f74ffa2d8bd29930"
+  },
+  "thresholds": {
+    "appearance": 0.55,
+    "geometry_ablation": 0.55,
+    "classical": 50
+  },
+  "split": "test",
+  "methods": [
+    "classical",
+    "seam_aware",
+    "learned"
+  ],
+  "preview_group": "plate_pilot_20",
+  "search": "Same top five, beam 16, pose refinement; only tree edge score changes in learned.",
+  "note": "Phase 05 comparative evaluation. Phase 06 gate is separate."
+}

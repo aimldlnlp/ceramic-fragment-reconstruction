@@ -1,0 +1,5 @@
+{
+  "development": {"asset": "plate_001", "seeds": [11, 12, 13]},
+  "validation": {"asset": "plate_002", "seeds": [21, 22]},
+  "test": {"asset": "plate_003", "seeds": [31, 32]}
+}

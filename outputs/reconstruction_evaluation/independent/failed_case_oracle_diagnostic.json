@@ -1,0 +1,139 @@
+{
+  "oracle_pose_graph": {
+    "edges": 5,
+    "raw": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.030897207367795602,
+      "centroid_mm": 7.571144842548168,
+      "rotation_deg": 7.8588861393558584,
+      "seam_rms_mm": 3.1229319977976076,
+      "symmetry_abstention": false
+    },
+    "refined": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.024695031240702173,
+      "centroid_mm": 6.8525133404897725,
+      "rotation_deg": 7.629697499894798,
+      "seam_rms_mm": 3.5657206707045783,
+      "symmetry_abstention": false
+    },
+    "optimizer": {
+      "success": true,
+      "nfev": 26,
+      "residual_rms_m": 0.00013197770032081306,
+      "max_translation_adjustment_m": 0.00197488227164158
+    }
+  },
+  "oracle_observed_refinement": {
+    "selected": 6,
+    "valid_selected": 6,
+    "valid_observed": 6,
+    "valid_rejected": 0,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.03842716711349419,
+    "centroid_mm": 6.525113504934534,
+    "rotation_deg": 3.2981555553408115,
+    "seam_rms_mm": 3.3641007926098005,
+    "symmetry_abstention": false
+  },
+  "observed_refinement_support": 381,
+  "runtime_links": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "oracle_links": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "wrong_runtime_links": [
+    [
+      1,
+      4
+    ]
+  ],
+  "withheld": [
+    2
+  ],
+  "completed_attempts": [
+    {
+      "fragment": 4,
+      "seed_pair": [
+        1,
+        4
+      ],
+      "support": 307,
+      "attachment": [
+        0.9487179487179487
+      ],
+      "required_if_single": 0.7012499999999999,
+      "accepted": true
+    },
+    {
+      "fragment": 2,
+      "seed_pair": [
+        2,
+        3
+      ],
+      "support": 300,
+      "attachment": [
+        0.6842105263157895
+      ],
+      "required_if_single": 0.7012499999999999,
+      "accepted": false
+    },
+    {
+      "fragment": 2,
+      "seed_pair": [
+        2,
+        3
+      ],
+      "support": 383,
+      "attachment": [],
+      "required_if_single": 0.8069551282051282,
+      "accepted": false
+    }
+  ]
+}

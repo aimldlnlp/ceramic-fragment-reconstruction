@@ -1,0 +1,10 @@
+{
+  "status": "development gate not passed; acceptance fixed before any future held-out assembly evaluation",
+  "origin": "development diagnostic limits and explicit requirements; not measured held-out results",
+  "candidate_pose_recall_at_5": {"minimum": 1.0, "angle_deg_max": 6, "centroid_mm_max": 6},
+  "assembly": {"max_centroid_error_mm": 6, "max_rotation_error_deg": 6, "max_overlap_fraction": 0.05, "max_reference_seam_rms_mm": 5},
+  "development": "Require all five development layouts to pass, treating symmetry consistently across the complete assembly; no unsupported complete claim.",
+  "failure_cases": "Actual RGB missing-fragment input must be partial or ambiguous; the selected assembly must not include an unrelated fragment in the actual RGB distractor case. Empty observation must be rejected.",
+  "oracle_isolation": "Runtime receives only RGB and calibration; annotations are evaluator-only. Verify unavailable or randomized hidden metadata cannot affect predictions.",
+  "prerequisites": "No held-out evaluation until development, boundary-hypothesis measurement, seam ownership and isolation gates pass. Record old test-set segmentation exposure."
+}

@@ -1,0 +1,59 @@
+{
+  "phase06": "FAIL",
+  "development": [
+    5,
+    5
+  ],
+  "independent": [
+    5,
+    6
+  ],
+  "failures": [
+    "phase06_final_02"
+  ],
+  "valid_fragments": [
+    31,
+    32
+  ],
+  "candidate_recall": [
+    19,
+    19
+  ],
+  "reservation_verified": true,
+  "distinct_fracture_files_verified": true,
+  "regression_tests": 18,
+  "learned_ablation": "Identical poses, selected links and status on 5 development cases",
+  "budget": {
+    "previous": {
+      "initial_prototype": 1,
+      "additional_authorized": 2,
+      "additional_used": 2
+    },
+    "newly_authorized": 2,
+    "consumed": 2,
+    "baseline": "phase06-001/iteration2",
+    "reserved_sha256": "249e15a9a52da571db87eb9eb14abf1478a38ad157e86258a46d25eaa9a3ec22",
+    "iterations": [
+      "Bounded completion with direct observed seam fitting",
+      "Corroboration and relative coverage verification for leaf extensions"
+    ]
+  },
+  "performance": {
+    "validation": {
+      "seconds": [
+        3.7010041999983514,
+        4.288874600000781,
+        9.225988600001074
+      ],
+      "peak_mib": 352.01171875
+    },
+    "independent": {
+      "seconds": [
+        3.2716674000002968,
+        4.388091099999656,
+        9.51784039999984
+      ],
+      "peak_mib": 354.3828125
+    }
+  }
+}

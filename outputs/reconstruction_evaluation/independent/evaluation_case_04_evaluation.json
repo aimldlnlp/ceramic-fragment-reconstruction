@@ -1,0 +1,98 @@
+{
+  "group": "phase06_final_04",
+  "case": "symmetric",
+  "status": "ambiguous",
+  "checks": {
+    "detection_identity": true,
+    "coverage": true,
+    "foreign_rejected": true,
+    "geometry": true,
+    "candidate_recall": true,
+    "seam_selection": true,
+    "status": true
+  },
+  "passed": true,
+  "metrics": {
+    "selected": 6,
+    "valid_selected": 6,
+    "valid_observed": 6,
+    "valid_rejected": 0,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.019957372602208874,
+    "centroid_mm": null,
+    "rotation_deg": null,
+    "seam_rms_mm": null,
+    "symmetry_abstention": true
+  },
+  "geometry": {
+    "selected": 6,
+    "valid_selected": 6,
+    "valid_observed": 6,
+    "valid_rejected": 0,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.019957372602208874,
+    "centroid_mm": 1.5074720479552723,
+    "rotation_deg": 0.9279262952722717,
+    "seam_rms_mm": 2.427293292263291,
+    "symmetry_abstention": false
+  },
+  "symmetry": {
+    "texture_rotational_disagreement": 0.02277323485447991,
+    "alternatives": [
+      {
+        "error": 0.48545865845265823,
+        "metrics": {
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.019957372602208874,
+          "centroid_mm": 1.5074720479552723,
+          "rotation_deg": 0.9279262952722717,
+          "seam_rms_mm": 2.427293292263291,
+          "symmetry_abstention": false
+        },
+        "slots": {
+          "0": 0,
+          "1": 2,
+          "2": 5,
+          "3": 4,
+          "4": 1,
+          "5": 3
+        }
+      },
+      {
+        "error": 0.482545891046406,
+        "metrics": {
+          "selected": 6,
+          "valid_selected": 6,
+          "valid_observed": 6,
+          "valid_rejected": 0,
+          "foreign_selected": 0,
+          "unassociated_selected": 0,
+          "max_overlap": 0.014188532555879495,
+          "centroid_mm": 1.7569153652866116,
+          "rotation_deg": 0.7308541958947985,
+          "seam_rms_mm": 2.41272945523203,
+          "symmetry_abstention": false
+        },
+        "slots": {
+          "0": 0,
+          "1": 1,
+          "2": 4,
+          "3": 3,
+          "4": 5,
+          "5": 2
+        }
+      }
+    ],
+    "checked_equivalent": true
+  },
+  "candidate_recall_numerator": null,
+  "candidate_recall_denominator": null,
+  "correct_links": null
+}

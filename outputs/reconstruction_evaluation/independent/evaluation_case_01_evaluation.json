@@ -1,0 +1,45 @@
+{
+  "group": "phase06_final_01",
+  "case": "nominal",
+  "status": "complete",
+  "checks": {
+    "detection_identity": true,
+    "coverage": true,
+    "foreign_rejected": true,
+    "geometry": true,
+    "candidate_recall": true,
+    "seam_selection": true,
+    "status": true
+  },
+  "passed": true,
+  "metrics": {
+    "selected": 6,
+    "valid_selected": 6,
+    "valid_observed": 6,
+    "valid_rejected": 0,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.0196078431372549,
+    "centroid_mm": 1.2643933230619617,
+    "rotation_deg": 1.8220337644279303,
+    "seam_rms_mm": 2.1152572068745323,
+    "symmetry_abstention": false
+  },
+  "geometry": {
+    "selected": 6,
+    "valid_selected": 6,
+    "valid_observed": 6,
+    "valid_rejected": 0,
+    "foreign_selected": 0,
+    "unassociated_selected": 0,
+    "max_overlap": 0.0196078431372549,
+    "centroid_mm": 1.2643933230619617,
+    "rotation_deg": 1.8220337644279303,
+    "seam_rms_mm": 2.1152572068745323,
+    "symmetry_abstention": false
+  },
+  "symmetry": null,
+  "candidate_recall_numerator": 6,
+  "candidate_recall_denominator": 6,
+  "correct_links": 6
+}

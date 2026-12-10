@@ -1,0 +1,278 @@
+[
+  {
+    "group": "plate_pilot_14",
+    "case": "distractor",
+    "status": "partial",
+    "checks": {
+      "detection_identity": true,
+      "coverage": true,
+      "foreign_rejected": true,
+      "geometry": true,
+      "candidate_recall": true,
+      "seam_selection": true,
+      "status": true
+    },
+    "passed": true,
+    "metrics": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.03248912765413149,
+      "centroid_mm": 3.7241254502854124,
+      "rotation_deg": 0.8545248339313325,
+      "seam_rms_mm": 2.953871162219223,
+      "symmetry_abstention": false
+    },
+    "geometry": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.03248912765413149,
+      "centroid_mm": 3.7241254502854124,
+      "rotation_deg": 0.8545248339313325,
+      "seam_rms_mm": 2.953871162219223,
+      "symmetry_abstention": false
+    },
+    "symmetry": null,
+    "candidate_recall_numerator": 5,
+    "candidate_recall_denominator": 5,
+    "correct_links": 5
+  },
+  {
+    "group": "plate_pilot_15",
+    "case": "nominal",
+    "status": "ambiguous",
+    "checks": {
+      "detection_identity": true,
+      "coverage": true,
+      "foreign_rejected": true,
+      "geometry": true,
+      "candidate_recall": true,
+      "seam_selection": true,
+      "status": true
+    },
+    "passed": true,
+    "metrics": {
+      "selected": 5,
+      "valid_selected": 5,
+      "valid_observed": 5,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.02171095268956578,
+      "centroid_mm": null,
+      "rotation_deg": null,
+      "seam_rms_mm": null,
+      "symmetry_abstention": true
+    },
+    "geometry": {
+      "selected": 5,
+      "valid_selected": 5,
+      "valid_observed": 5,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.02171095268956578,
+      "centroid_mm": 1.9944553178383269,
+      "rotation_deg": 1.17788286985296,
+      "seam_rms_mm": 3.471042685492877,
+      "symmetry_abstention": false
+    },
+    "symmetry": {
+      "texture_rotational_disagreement": 0.018794513321023477,
+      "alternatives": [
+        {
+          "error": 0.6942085370985753,
+          "metrics": {
+            "selected": 5,
+            "valid_selected": 5,
+            "valid_observed": 5,
+            "valid_rejected": 0,
+            "foreign_selected": 0,
+            "unassociated_selected": 0,
+            "max_overlap": 0.02171095268956578,
+            "centroid_mm": 1.9944553178383269,
+            "rotation_deg": 1.17788286985296,
+            "seam_rms_mm": 3.471042685492877,
+            "symmetry_abstention": false
+          },
+          "slots": {
+            "0": 0,
+            "1": 1,
+            "2": 3,
+            "3": 4,
+            "4": 2
+          }
+        },
+        {
+          "error": 0.6066633991050735,
+          "metrics": {
+            "selected": 5,
+            "valid_selected": 5,
+            "valid_observed": 5,
+            "valid_rejected": 0,
+            "foreign_selected": 0,
+            "unassociated_selected": 0,
+            "max_overlap": 0.01474400518470512,
+            "centroid_mm": 2.0458902077392516,
+            "rotation_deg": 1.1542375840661496,
+            "seam_rms_mm": 3.0333169955253676,
+            "symmetry_abstention": false
+          },
+          "slots": {
+            "0": 0,
+            "1": 3,
+            "2": 2,
+            "3": 4,
+            "4": 1
+          }
+        }
+      ],
+      "checked_equivalent": true
+    },
+    "candidate_recall_numerator": null,
+    "candidate_recall_denominator": null,
+    "correct_links": null
+  },
+  {
+    "group": "plate_pilot_16",
+    "case": "nominal",
+    "status": "complete",
+    "checks": {
+      "detection_identity": true,
+      "coverage": true,
+      "foreign_rejected": true,
+      "geometry": true,
+      "candidate_recall": true,
+      "seam_selection": true,
+      "status": true
+    },
+    "passed": true,
+    "metrics": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.01694310683074728,
+      "centroid_mm": 1.5603209556138213,
+      "rotation_deg": 3.1515320179509123,
+      "seam_rms_mm": 2.5881689502250413,
+      "symmetry_abstention": false
+    },
+    "geometry": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.01694310683074728,
+      "centroid_mm": 1.5603209556138213,
+      "rotation_deg": 3.1515320179509123,
+      "seam_rms_mm": 2.5881689502250413,
+      "symmetry_abstention": false
+    },
+    "symmetry": null,
+    "candidate_recall_numerator": 6,
+    "candidate_recall_denominator": 6,
+    "correct_links": 6
+  },
+  {
+    "group": "plate_pilot_17",
+    "case": "missing",
+    "status": "partial",
+    "checks": {
+      "detection_identity": true,
+      "coverage": true,
+      "foreign_rejected": true,
+      "geometry": true,
+      "candidate_recall": true,
+      "seam_selection": true,
+      "status": true
+    },
+    "passed": true,
+    "metrics": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.02112482853223594,
+      "centroid_mm": 2.4165419142240983,
+      "rotation_deg": 3.006624244071889,
+      "seam_rms_mm": 2.4419882987477206,
+      "symmetry_abstention": false
+    },
+    "geometry": {
+      "selected": 6,
+      "valid_selected": 6,
+      "valid_observed": 6,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.02112482853223594,
+      "centroid_mm": 2.4165419142240983,
+      "rotation_deg": 3.006624244071889,
+      "seam_rms_mm": 2.4419882987477206,
+      "symmetry_abstention": false
+    },
+    "symmetry": null,
+    "candidate_recall_numerator": 5,
+    "candidate_recall_denominator": 5,
+    "correct_links": 5
+  },
+  {
+    "group": "plate_pilot_18",
+    "case": "distractor",
+    "status": "partial",
+    "checks": {
+      "detection_identity": true,
+      "coverage": true,
+      "foreign_rejected": true,
+      "geometry": true,
+      "candidate_recall": true,
+      "seam_selection": true,
+      "status": true
+    },
+    "passed": true,
+    "metrics": {
+      "selected": 4,
+      "valid_selected": 4,
+      "valid_observed": 4,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.006019447445593456,
+      "centroid_mm": 1.419540075430293,
+      "rotation_deg": 1.8105882925834798,
+      "seam_rms_mm": 1.5695547809395107,
+      "symmetry_abstention": false
+    },
+    "geometry": {
+      "selected": 4,
+      "valid_selected": 4,
+      "valid_observed": 4,
+      "valid_rejected": 0,
+      "foreign_selected": 0,
+      "unassociated_selected": 0,
+      "max_overlap": 0.006019447445593456,
+      "centroid_mm": 1.419540075430293,
+      "rotation_deg": 1.8105882925834798,
+      "seam_rms_mm": 1.5695547809395107,
+      "symmetry_abstention": false
+    },
+    "symmetry": null,
+    "candidate_recall_numerator": 3,
+    "candidate_recall_denominator": 3,
+    "correct_links": 3
+  }
+]

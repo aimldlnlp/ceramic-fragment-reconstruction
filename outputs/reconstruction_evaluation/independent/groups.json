@@ -1,0 +1,50 @@
+[
+  {
+    "group": "phase06_final_00",
+    "seed": 8100,
+    "count": 5,
+    "case": "nominal",
+    "symmetric": false,
+    "split": "test"
+  },
+  {
+    "group": "phase06_final_01",
+    "seed": 8101,
+    "count": 6,
+    "case": "nominal",
+    "symmetric": false,
+    "split": "test"
+  },
+  {
+    "group": "phase06_final_02",
+    "seed": 8102,
+    "count": 7,
+    "case": "missing",
+    "symmetric": false,
+    "split": "test"
+  },
+  {
+    "group": "phase06_final_03",
+    "seed": 8103,
+    "count": 5,
+    "case": "distractor",
+    "symmetric": false,
+    "split": "test"
+  },
+  {
+    "group": "phase06_final_04",
+    "seed": 8104,
+    "count": 6,
+    "case": "symmetric",
+    "symmetric": true,
+    "split": "test"
+  },
+  {
+    "group": "phase06_final_05",
+    "seed": 8105,
+    "count": 7,
+    "case": "ambiguous",
+    "symmetric": true,
+    "split": "test"
+  }
+]

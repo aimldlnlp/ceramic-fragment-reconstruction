@@ -1,0 +1,83 @@
+{
+  "hashes": {
+    "ceramic/__init__.py": "a6756864eb336158f228346bf0087ed4838e5320777cdb89f8e7135df2bfe97c",
+    "ceramic/assembly.py": "4ac7febb57bdf0af5cba62b19844ad20df8a7c84bfef0b12ca1e8e2360f21da4",
+    "ceramic/geometry.py": "18ec096869df2aeca47f89ebcedbed2cd6369febea736512de8018bcc771f991",
+    "ceramic/global_assembly.py": "8c9be569a83131d6aab805d4442d4b20bdfa2851edb0a3c5f65d51ac4e99fb4e",
+    "ceramic/matching.py": "14b551eec2b6b29e2006a0a59b17805ea7b93b66f4eb26638a34f0e32f419d51",
+    "ceramic/perception.py": "e50e69d47f1ad00bfd27a77f995fe54dfc9ab73dd80ac54129f28d92db8db4bc",
+    "ceramic/phase06_hybrid.py": "308e5ffad91d50018c92ab33d74f48e9f9bad911d8ab120bfce0d35159ae20fe",
+    "ceramic/phase06_solver.py": "742389c37ee8518cc0ac8153c26c90aec299c1b7fa4055a9dda29473b930b7f8",
+    "ceramic/pipeline.py": "f4cdcb7f83ccf8314e6723de23c7b1b5fd3ba34505137caf34839fd3801cd963",
+    "ceramic/pose_graph.py": "f4e415752265e587b47c03273858f5ae59f437237337fc51ffb4c3c8112e4f4f",
+    "ceramic/rim.py": "7c466b1f22eb3f3ff11ace6c9e0112a752c28645f2efa468d1107290ee0c64e9",
+    "ceramic/rim_matching.py": "b34b88fa4a11ef8961c09299b83daa9c78c6822a6e3189264be334e537cf537b",
+    "ceramic/seam_model.py": "267b18be0b239bb432cdb8b74368f8bb718b18985ee4ed79bead337d1d5e8c24",
+    "ceramic/seam_observation.py": "b434cdd11cd0afd00a547a5ff7b2367b802851e851b3326e60cacbd9d865d358",
+    "ceramic/seam_refinement.py": "8c4c536dc5efa4219e2f44b6b57d34713cff6d31a4574604aeadcba40242e524",
+    "scripts/pilot_render.py": "8bcf2ff4faf15370cc9138b4c77ff0efba272636953d6ff895701eff88747586",
+    "scripts/pilot_supervision.py": "e26adf85233525c31ace1cf35b9b96c762e8f2c6b3222667a18033035dc1966d",
+    "scripts/pilot_evaluate.py": "6899a57b38ec427d8a6ce6241c70b0e49abb9d95d8e372b1a48a3e383d835b6b",
+    "blender/create_plate.py": "67bff6663892ef05ff17c1ca2d7e73de4da7d75ac079c68e3c85e2a54b47344b",
+    "outputs/phase06-001/reserved_groups.json": "249e15a9a52da571db87eb9eb14abf1478a38ad157e86258a46d25eaa9a3ec22",
+    "configs/phase04_global_gate.json": "0cb88561dbfe4210f50283634e899804c30fa822df18607ec3f5c3dd00a366b7",
+    "outputs/phase02/calibration.json": "9120e1915e697326c543973e69c426d991a15c53774684a6f74ffa2d8bd29930",
+    "outputs/phase02/scene.xml": "c9f3921c15c1a6c5583fa0eb1b205954c97ab3a0bfc61a7a152342f3cc4c8098",
+    "outputs/phase05-pilot-001/geometry_ablation.pt": "6a07276350f4f78be802b74b4ece5cffff7de6b810a9d4723f44489c70394f04",
+    "outputs/phase05-pilot-001/appearance.pt": "9f6e797d6ecebe30a0e6c4e3d0ee141dd77d03aca80c0a01c3690237e3192a02",
+    "scripts/phase06_targeted_gate.py": "df8dc434a7f8b0f1b47281a56c28b3611c52f44fbb377679db2f7dc39f1a0c3a"
+  },
+  "groups": [
+    {
+      "group": "phase06_final_00",
+      "seed": 8100,
+      "count": 5,
+      "case": "nominal",
+      "symmetric": false,
+      "split": "test"
+    },
+    {
+      "group": "phase06_final_01",
+      "seed": 8101,
+      "count": 6,
+      "case": "nominal",
+      "symmetric": false,
+      "split": "test"
+    },
+    {
+      "group": "phase06_final_02",
+      "seed": 8102,
+      "count": 7,
+      "case": "missing",
+      "symmetric": false,
+      "split": "test"
+    },
+    {
+      "group": "phase06_final_03",
+      "seed": 8103,
+      "count": 5,
+      "case": "distractor",
+      "symmetric": false,
+      "split": "test"
+    },
+    {
+      "group": "phase06_final_04",
+      "seed": 8104,
+      "count": 6,
+      "case": "symmetric",
+      "symmetric": true,
+      "split": "test"
+    },
+    {
+      "group": "phase06_final_05",
+      "seed": 8105,
+      "count": 7,
+      "case": "ambiguous",
+      "symmetric": true,
+      "split": "test"
+    }
+  ],
+  "symmetric_rule": "Whole-layout slot assignment; ambiguous requires only near geometry/appearance-equivalent alternatives.",
+  "generation": "Existing deterministic CPU scene with within-final donors. Ambiguous group removes two separated symmetric wedges.",
+  "no_tuning": true
+}
